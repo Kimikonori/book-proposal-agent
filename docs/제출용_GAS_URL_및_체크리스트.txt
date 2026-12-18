@@ -1,0 +1,25 @@
+============================================================
+소프트웨어 역량 검증 심화 시험 — 제출용 정보 요약
+============================================================
+
+[1] 제출 파일명 (공유폴더 Google Docs)
+- 파일명: 이름_학번 (예: 강준하_2289041)
+
+[2] 클라이언트(GAS) 접속 URL (3-2 제출용 - 복사해서 문서에 붙여넣기)
+https://script.google.com/macros/s/AKfycbwwrCeowNj8O1cJ3M9_PanGRpOm3YgtnMylFhREo5jck6d-9XSu2y2hrpC0BgE1odb9IA/exec
+
+[3] GAS 프로젝트 편집기 URL (참고)
+https://script.google.com/d/1-fUVZ7VKno0qzkNuHWYgjKGdjp7vNmq8RWVROp60aE7nqrjcWfEtEPC4/edit
+
+[4] 제출 구성 체크리스트
+- 3-1 캡처 2장 (각 1장씩):
+  (1) Cloud Run 서버 연결 상태 화면 (Cloud Run URL 루트 접속 화면)
+  (2) GAS 클라이언트 화면 (멀티 에이전트 그래프 구성도 + 사용자 질의 결과 포함)
+- 3-2 클라이언트 URL: 위 GAS 접속 URL 붙여넣기
+- 3-3 전체 시스템 구성도 (파워포인트):
+  같은 폴더의 '시스템_구성도.pptx' (개발환경 + 각 시스템 설명도 포함 6슬라이드)
+
+[5] 참고 생성 산출물
+- outline.md (최종 목차 예시)
+- book_proposal.md (book_proposal_generator 출력 결과 예시)
+============================================================

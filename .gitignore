@@ -1,0 +1,18 @@
+# Secrets & environment files
+.env
+.env.*
+*.json
+!appsscript.json
+.clasprc.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Outputs & logs
+server/outputs/
+*.log
+.DS_Store
